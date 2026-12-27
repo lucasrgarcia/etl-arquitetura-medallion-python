@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "nome": "Smartphone Galaxy S23",
+    "categoria": "Eletrônicos",
+    "preco": 3499.99,
+    "marca": "Samsung",
+    "descricao": "Smartphone com tela de 6.1 polegadas, 128GB de armazenamento",
+    "estoque": 45,
+    "avaliacao": 4.5,
+    "tags": ["smartphone", "android", "samsung", "5g"]
+  },
+  {
+    "id": 2,
+    "nome": "Notebook Dell Inspiron",
+    "categoria": "Informática",
+    "preco": 2899.99,
+    "marca": "Dell",
+    "descricao": "Notebook com processador Intel i5, 8GB RAM, 256GB SSD",
+    "estoque": 23,
+    "avaliacao": 4.3,
+    "tags": ["notebook", "dell", "intel", "windows"]
+  },
+  {
+    "id": 3,
+    "nome": "Tênis Nike Air Max",
+    "categoria": "Esportes",
+    "preco": 299.99,
+    "marca": "Nike",
+    "descricao": "Tênis esportivo com tecnologia Air Max, confortável para corrida",
+    "estoque": 67,
+    "avaliacao": 4.7,
+    "tags": ["tênis", "nike", "esporte", "corrida"]
+  },
+  {
+    "id": 4,
+    "nome": "Livro O Senhor dos Anéis",
+    "categoria": "Livros",
+    "preco": 89.90,
+    "marca": "Martins Fontes",
+    "descricao": "Trilogia completa de J.R.R. Tolkien em edição especial",
+    "estoque": 34,
+    "avaliacao": 4.9,
+    "tags": ["livro", "fantasia", "tolkien", "trilogia"]
+  },
+  {
+    "id": 5,
+    "nome": "Fone de Ouvido Sony WH-1000XM4",
+    "categoria": "Eletrônicos",
+    "preco": 1799.99,
+    "marca": "Sony",
+    "descricao": "Fone de ouvido com cancelamento de ruído ativo e bluetooth",
+    "estoque": 19,
+    "avaliacao": 4.8,
+    "tags": ["fone", "sony", "bluetooth", "noise-cancelling"]
+  },
+  {
+    "id": 6,
+    "nome": "Cafeteira Elétrica Philips",
+    "categoria": "Eletrodomésticos",
+    "preco": 249.90,
+    "marca": "Philips",
+    "descricao": "Cafeteira com capacidade para 30 xícaras e sistema corta-pingos",
+    "estoque": 52,
+    "avaliacao": 4.2,
+    "tags": ["cafeteira", "philips", "cozinha", "eletrodomestico"]
+  },
+  {
+    "id": 7,
+    "nome": "Mochila Executiva Samsonite",
+    "categoria": "Acessórios",
+    "preco": 459.99,
+    "marca": "Samsonite",
+    "descricao": "Mochila resistente à água com compartimento para notebook de 15.6 polegadas",
+    "estoque": 28,
+    "avaliacao": 4.6,
+    "tags": ["mochila", "samsonite", "executiva", "notebook"]
+  },
+  {
+    "id": 8,
+    "nome": "Smart TV LG 55 polegadas",
+    "categoria": "Eletrônicos",
+    "preco": 2999.00,
+    "marca": "LG",
+    "descricao": "Smart TV 4K com sistema webOS e controle por voz",
+    "estoque": 15,
+    "avaliacao": 4.4,
+    "tags": ["tv", "lg", "4k", "smart"]
+  },
+  {
+    "id": 9,
+    "nome": "Bicicleta Aro 29 Caloi",
+    "categoria": "Esportes",
+    "preco": 1299.99,
+    "marca": "Caloi",
+    "descricao": "Bicicleta mountain bike com 21 marchas e quadro em alumínio",
+    "estoque": 12,
+    "avaliacao": 4.5,
+    "tags": ["bicicleta", "caloi", "mountain-bike", "aro29"]
+  },
+  {
+    "id": 10,
+    "nome": "Relógio Smartwatch Apple Watch SE",
+    "categoria": "Eletrônicos",
+    "preco": 2199.00,
+    "marca": "Apple",
+    "descricao": "Smartwatch com monitor de frequência cardíaca e GPS integrado",
+    "estoque": 31,
+    "avaliacao": 4.7,
+    "tags": ["smartwatch", "apple", "fitness", "gps"]
+  }
+]

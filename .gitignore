@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+02-silver-validated/*.parquet
+.ipynb_checkpoints/
